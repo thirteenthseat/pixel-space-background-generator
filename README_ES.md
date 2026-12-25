@@ -2,7 +2,7 @@
 <h1 align="center">Pixel Space Background Generator</h1>
 <p align="center">Estrellas, planetas y nebulosas procedurales para Godot 4.7.</p>
 
-[English](README.md) · **Español** · [Validación](https://github.com/sempitern0/pixel-space-background-generator/actions)
+[English](README.md) · **Español** · [Validación](https://github.com/Dragonboon/pixel-space-background-generator/actions)
 
 Crea variaciones de fondos espaciales sin dibujarlas una a una. Puedes utilizarlas
 en una escena 2D o exportarlas a PNG. Es una adaptación a Godot del
@@ -97,7 +97,7 @@ Generador y algoritmos visuales originales de [Deep-Fold](https://github.com/Dee
 Adaptación a Godot mantenida por [sempitern0](https://github.com/sempitern0).
 Consulta [LICENSE](LICENSE) y conserva las atribuciones aplicables al redistribuir.
 
-[Comunica un problema](https://github.com/sempitern0/pixel-space-background-generator/issues)
+[Comunica un problema](https://github.com/Dragonboon/pixel-space-background-generator/issues)
 con versión de Godot, plataforma, semilla, ajustes y pasos de reproducción.
 
 ## Composición orgánica opcional
