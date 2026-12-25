@@ -1,4 +1,4 @@
-<p align="center"><img src="icon.svg" width="112" alt="Generador de fondos espaciales"></p>
+<p align="center"><img src="icon.png" width="112" alt="Generador de fondos espaciales"></p>
 <h1 align="center">Pixel Space Background Generator</h1>
 <p align="center">Estrellas, planetas y nebulosas procedurales para Godot 4.7.</p>
 

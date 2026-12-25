@@ -1,4 +1,4 @@
-<p align="center"><img src="icon.svg" width="112" alt="Pixel space background generator"></p>
+<p align="center"><img src="icon.png" width="112" alt="Pixel space background generator"></p>
 <h1 align="center">Pixel Space Background Generator</h1>
 <p align="center">Procedural stars, planets and nebulae for Godot 4.7.</p>
 
