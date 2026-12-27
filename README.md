@@ -2,7 +2,7 @@
 <h1 align="center">Pixel Space Background Generator</h1>
 <p align="center">Procedural stars, planets and nebulae for Godot 4.7.</p>
 
-**English** · [Español](README_ES.md) · [Validation](https://github.com/Dragonboon/pixel-space-background-generator/actions)
+**English** · [Español](README_ES.md) · [Validation](https://github.com/thirteenthseat/pixel-space-background-generator/actions)
 
 Create space backgrounds without painting each variation. Use the result live in a
 2D scene or export a standalone PNG. This is a Godot port of
@@ -93,13 +93,13 @@ composition is reproducible within this implementation; identical shader pixels
 across GPU drivers are not guaranteed. Windows, macOS and mobile hardware still
 need testing on the intended device.
 
-[Report an issue](https://github.com/Dragonboon/pixel-space-background-generator/issues)
+[Report an issue](https://github.com/thirteenthseat/pixel-space-background-generator/issues)
 with your Godot version, platform, seed, settings and reproduction steps.
 
 ## Credits and license
 
 Original generator and visual algorithms by [Deep-Fold](https://github.com/Deep-Fold).
-Godot port maintained by [sempitern0](https://github.com/sempitern0).
+Godot port maintained by [Thirteenth Seat](https://github.com/thirteenthseat).
 See [LICENSE](LICENSE) and preserve applicable attribution when redistributing.
 
 ## Astronomical composition

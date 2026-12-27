@@ -1,6 +1,6 @@
 # Plan técnico consolidado — Pixel Space Background Generator
 
-Fecha: 2026-10-17 · Rama objetivo: `main` · Godot 4.7.x · Repositorio: `sempitern0/pixel-space-background-generator`
+Fecha: 2026-10-17 · Rama objetivo: `main` · Godot 4.7.x · Repositorio: `thirteenthseat/pixel-space-background-generator`
 
 ## Objetivo
 
@@ -93,7 +93,7 @@ python3 scripts/run_tests.py --godot /ruta/a/godot --render
 
 ## Para reanudar
 
-Abrir repo `sempitern0/pixel-space-background-generator` en `main`, revisar commits recientes, ejecutar pruebas locales Godot 4.7 y corregir cualquier error detectado antes de añadir sistemas. El usuario autoriza trabajo directo en `main`; todos los commits deben incluir `[skip ci]`. Priorizar usabilidad y calidad pixel art reproducible.
+Abrir repo `thirteenthseat/pixel-space-background-generator` en `main`, revisar commits recientes, ejecutar pruebas locales Godot 4.7 y corregir cualquier error detectado antes de añadir sistemas. El usuario autoriza trabajo directo en `main`; todos los commits deben incluir `[skip ci]`. Priorizar usabilidad y calidad pixel art reproducible.
 
 ## Actualización: dos paradigmas de parallax (17/10/2026)
 
